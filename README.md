@@ -53,7 +53,7 @@ The model is trained on the **PolyAI Banking77** dataset:
    predictor = IntentPredictor(model_path="./models/intent_bert")
    print(predictor.predict("I think I left my card in the ATM!"))
    
-📈 Evaluation MetricsMetric
+📈 Evaluation Metrics
     Metric     Score
     Precision	0.92
     Recall	   0.89
