@@ -41,3 +41,20 @@ The model is trained on the **PolyAI Banking77** dataset:
 1. **Clone the repo:**
    ```bash
    git clone [https://github.com/Subhasish-33/User-Intent-Classification.git](https://github.com/Subhasish-33/User-Intent-Classification.git)
+
+2. Install Dependencies:
+   pip install -r requirements.txt
+   
+3. Train the Model:
+   python src/train.py
+   
+4. Run Inference:
+   from src.predictor import IntentPredictor
+   predictor = IntentPredictor(model_path="./models/intent_bert")
+   print(predictor.predict("I think I left my card in the ATM!"))
+   
+📈 Evaluation MetricsMetric
+    Metric     Score
+    Precision	0.92
+    Recall	   0.89
+    F1-Score	0.90
