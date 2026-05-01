@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# ML Models & Data
+models/
+data/
+*.bin
+*.pt
+
+# OS
+.DS_Store
